@@ -1,0 +1,20 @@
+<!DOCTYPE html>
+<html>
+<head>
+	<title>lists</title>
+</head>
+<body>
+<ol type="A">
+	<h1>games</h1>
+<li>hockey</li>
+<li>chess</li>
+<li>carroms</li>
+</ol>
+<ol type="a">
+<h>shapes</h>
+<li>rectangle</li>
+<li>square</li>
+<li>circle</li>
+</ol>
+</body>
+</html>
